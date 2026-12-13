@@ -3,7 +3,7 @@
 一个用 SwiftUI 和 AppKit 写的 macOS 桌面骑行日历。它从你自己的 Strava 账号读取活动，在桌面显示每周骑行次数、骑行天数和运动分钟数。如果你用 Zwift 骑台，只要那次骑行已经同步到 Strava，日历就能读到它。
 
 <p align="center">
-  <img src="docs/screenshots/desktop-calendar.png" width="354" alt="Mac 桌面上的红橙色骑行日历，显示示例骑行次数、运动分钟和按周排列的训练圆点">
+  <img src="docs/screenshots/desktop-calendar.png" width="380" alt="Mac 桌面上的红橙色骑行日历，显示示例骑行次数、运动分钟和按周排列的训练圆点">
 </p>
 
 桌面日历预览（示例数据）。
@@ -43,22 +43,19 @@ open "build/骑行日历.app"
 
 每个人都用自己的 Strava API 应用和账号。新建的 API 应用默认允许创建者本人授权。如果 Zwift 活动在 Strava 里还没出现，请先检查 Zwift 的 Strava 连接。此 App 只连接 Strava。[Strava 开发入门](https://developers.strava.com/docs/getting-started/)
 
-<details>
-<summary>查看 Strava 配置截图</summary>
+### Strava 界面截图
 
-**创建 API 应用。** 在表单靠下的位置填写「网站」和「授权回调域」。回调域填 `127.0.0.1`。
+**创建 API 应用。** 在表单里填写网站和授权回调域。回调域填 `127.0.0.1`。
 
-<img src="docs/screenshots/strava-api-form.png" width="400" alt="Strava 创建 API 应用表单的网站、应用说明和授权回调域字段">
+![Strava 创建 API 应用表单的网站、应用说明和授权回调域字段](docs/screenshots/strava-api-form.png)
 
 **找到客户 ID 和客户端密钥。** 创建应用并上传图标后，配置页会出现这两行。点「客户端密钥」旁的「显示」即可复制密钥。
 
-<img src="docs/screenshots/strava-api-credentials.png" width="650" alt="Strava API 设置中的客户 ID 和客户端密钥字段，客户 ID 已遮蔽">
+![Strava API 设置里的客户 ID 和客户端密钥字段，客户 ID 已遮蔽](docs/screenshots/strava-api-credentials.png)
 
 **查看原版训练日志。** 骑行日历里的「打开训练日志」会带你回到 Strava 的周视图。
 
-<img src="docs/screenshots/strava-training-log.png" width="750" alt="Strava 训练日志表头，按周一到周日排列">
-
-</details>
+![Strava 训练日志表头，按周一到周日排列](docs/screenshots/strava-training-log.png)
 
 ## 交给 AI 配置
 
