@@ -1,0 +1,21 @@
+# Local build outputs and Swift/Xcode caches
+/build/
+/.build/
+/.build.*
+/DerivedData/
+*.xcuserstate
+xcuserdata/
+*.dSYM/
+
+# Personal configuration, credentials, and activity exports
+.env
+.env.*
+*.local.json
+*.keychain*
+activity-cache.json
+*.fit
+*.gpx
+*.tcx
+
+# Finder metadata
+.DS_Store
